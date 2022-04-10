@@ -104,8 +104,8 @@ Create a global variable with the following structure:
 ```javascript
 __$STAK = {
    attributes : {
-     months : {
-         datepicker : ["Janeiro","Fevereiro","Março","Abril","Maio","Junho","Julho","Agosto","Setembro","Outubro","Novembro","Dezembro"]
+     datepicker : {
+        months : ["Janeiro","Fevereiro","Março","Abril","Maio","Junho","Julho","Agosto","Setembro","Outubro","Novembro","Dezembro"]
      }    
    }
 }
