@@ -73,7 +73,8 @@ __$STAK = {
       textarea:"<css here>", //for st-textarea,
       timepicker:"<css here>", //for st-timepicker
       tabs:"<css here>", //for st-tabs
-      tab:"<css here>" //for st-tab
+      tab:"<css here>", //for st-tab
+      grouplist:"<css here>" //for st-grouplist
    }
 
 }
